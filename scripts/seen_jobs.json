@@ -15,10 +15,6 @@
     "title": "Dygnspass hos 22årig kille i Tobo/Örbyhus? Körkort och bil ett krav",
     "first_seen": "2026-11-04"
   },
-  "pb_31716454": {
-    "title": "Timvikarier sökes till 30 årig kille i Norrtälje",
-    "first_seen": "2026-11-12"
-  },
   "pb_31737596": {
     "title": "Personlig Assistent till man i Vänge, Uppsala Körkort ett krav",
     "first_seen": "2026-11-17"
@@ -134,5 +130,13 @@
   "pb_31830393": {
     "title": "Personlig assistent till kille i Uppsala",
     "first_seen": "2026-12-09"
+  },
+  "pb_31844468": {
+    "title": "Personlig assistent sökes till aktiv 35-årig man i Uppsala",
+    "first_seen": "2026-12-11"
+  },
+  "lj_ktiv35rigmaniuppsala": {
+    "title": "NyPersonlig assistent sökes till aktiv 35-årig man i Uppsala",
+    "first_seen": "2026-12-11"
   }
 }
