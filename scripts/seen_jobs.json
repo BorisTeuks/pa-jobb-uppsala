@@ -11,10 +11,6 @@
     "title": "Personlig Assistent till man i Vänge, Uppsala Körkort ett krav",
     "first_seen": "2026-11-17"
   },
-  "pb_31746904": {
-    "title": "Personlig assistent sökes till 18 årig pojke i Uppsala.",
-    "first_seen": "2026-11-19"
-  },
   "pb_31761979": {
     "title": "Personlig Assistent åt en man i Uppsala",
     "first_seen": "2026-11-21"
@@ -49,10 +45,6 @@
   },
   "lu_httpaassistansprimassse": {
     "title": "Personlig assistent till ung man i Uppsala",
-    "first_seen": "2026-11-30"
-  },
-  "lu_ruitmentapply2200source2": {
-    "title": "Timvikarier sökes till social man i 70-års åldern i Uppsala",
     "first_seen": "2026-11-30"
   },
   "lu_ruitmentapply2013source2": {
@@ -119,16 +111,16 @@
     "title": "Personlig assistent sökes till aktiv 35-årig man i Uppsala",
     "first_seen": "2026-12-11"
   },
-  "lu_8f82447aae8cfffae341a123": {
+  "pb_31870996": {
+    "title": "50% fast tjänst hos 22årig kille i Tobo/Örbyhus? Körkort och bil ett krav",
+    "first_seen": "2026-12-19"
+  },
+  "pb_31870601": {
+    "title": "Timvikarier sökes till social man i 70-års åldern i Uppsala",
+    "first_seen": "2026-12-19"
+  },
+  "pb_31868809": {
     "title": "Avlösare i hemmet till sexårig pojke",
-    "first_seen": "2026-12-18"
-  },
-  "lj_ani70rslderniuppsala": {
-    "title": "NyTimvikarier sökes till social man i 70-års åldern i Uppsala",
-    "first_seen": "2026-12-18"
-  },
-  "lj_emmettillsexrigpojke": {
-    "title": "NyAvlösare i hemmet till sexårig pojke",
-    "first_seen": "2026-12-18"
+    "first_seen": "2026-12-19"
   }
 }
