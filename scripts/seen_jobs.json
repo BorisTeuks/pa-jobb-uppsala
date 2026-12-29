@@ -122,5 +122,13 @@
   "lu_ecruitmentapply23source2": {
     "title": "Vill du assistera mig på min gård utanför Uppsala?",
     "first_seen": "2026-12-27"
+  },
+  "lj_rskestillmaniuppsala": {
+    "title": "NyTimvikarier sökes till man i Uppsala",
+    "first_seen": "2026-12-29"
+  },
+  "lj_tillmanutanfruppsala": {
+    "title": "NyTrädgårdsintresserad assistent med körkort sökes till man utanför uppsala.",
+    "first_seen": "2026-12-29"
   }
 }
